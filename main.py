@@ -2,7 +2,7 @@ import os
 
 SENTENCE = (
     "AgentQuest should unlock a badge tier after seven check-ins in a row, "
-    "so each check-in moves the user closer to a mint only streak holders "
+    "so each check-in advances the user closer to a mint only streak holders "
     "can claim, and the badge shows the streak so others join too."
 )
 
